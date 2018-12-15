@@ -5,3 +5,4 @@
 ![](https://i.imgur.com/3sDXTFP.png)
 
 ![](https://i.imgur.com/xVO4MHM.png)
+*Также можно выбрать шрифт Consolas
