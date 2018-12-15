@@ -1,8 +1,6 @@
 ***
-1. ![](https://i.imgur.com/42g9IdU.png)
+1. ![](https://i.imgur.com/XEa33RY.png)
 
-2. ![](https://i.imgur.com/3sDXTFP.png)
-
-3. ![](https://i.imgur.com/xVO4MHM.png)
+2. ![](https://i.imgur.com/v5BMw3P.png)
 
 *Также можно выбрать шрифт Consolas
